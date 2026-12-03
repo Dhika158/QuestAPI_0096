@@ -1,11 +1,8 @@
 package com.example.questapi.viewmode
 
-interface ServiceApiSiswa {
-    @GET("bacaTeman.php")
-    suspend fun getSiswa(): List<DataSiswa>
-
-    @POST("insertTM.php")
-    suspend fun postSiswa(@Body dataSiswa: DataSiswa):retrofit2
-    .Response<Void>
-
-}
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.createSavedStateHandle
+import androidx.lifecycle.viewmodel.CreationExtras
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.example.mydatasiswa.repositori.AplikasiDataSiswa
